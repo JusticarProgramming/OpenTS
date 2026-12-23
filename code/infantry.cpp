@@ -1443,7 +1443,7 @@ void InfantryClass::AI(void)
 		}
 	}
 
-	if (Locomotion->Is_Moving_Now() && HeightAGL > 0 && Get_Sight_Range() > 0) {
+	if ((Locomotion->Is_Moving_Now() || Is_JumpJet()) && HeightAGL > 0 && Get_Sight_Range() > 0) {
 		if (!LookTimer) {
 			Look();
 			LookTimer = TICKS_PER_SECOND;

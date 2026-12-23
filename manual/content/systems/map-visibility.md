@@ -161,7 +161,7 @@ Outside a campaign, the vehicles, infantry and structures of a house with [`Mult
 Regular looks happen as follows:
 
 - A vehicle or infantryman looks each time it reaches the center of a cell.
-- An infantryman looks once a second while it is moving in the air, if its sight range is above zero.
+- An infantryman looks once a second while it is moving in the air or hovering under jumpjet power, if its sight range is above zero.
 - An aircraft looks every 15 frames. It skips the playable-area test but otherwise uses its [sight range](#sight-range).
 
 A landed aircraft sees one cell, whatever its sight range.
